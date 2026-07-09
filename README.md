@@ -23,5 +23,3 @@ A **Random Forest Classifier** is implemented to handle multi-class prediction t
 2. Install all the necessary dependencies:
    ```bash
    pip install -r requirements.txt
-   ## Model Download
-Download the trained model file (`credit_scoring_model.pkl`) from [Google Drive Link](https://drive.google.com/file/d/1kCm2flLFQtoYV_lEgn1nzh52nMTSoEKZ/view?usp=drive_link) and place it in this project folder.
