@@ -23,3 +23,12 @@ A **Random Forest Classifier** is implemented to handle multi-class prediction t
 2. Install all the necessary dependencies:
    ```bash
    pip install -r requirements.txt
+   ## Dataset
+
+The dataset used in this project is available on Google Drive:
+https://drive.google.com/file/d/1lHMJ6d1bImgsrSyNzyV_Sk8cpSV9oGmi/view?usp=sharing
+
+
+The trained model files are available on Google Drive:
+https://drive.google.com/file/d/1kCm2flLFQtoYV_lEgn1nzh52nMTSoEKZ/view?usp=sharing
+
